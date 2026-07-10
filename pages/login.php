@@ -65,3 +65,4 @@
     </div>
 </form>
 <p class="foot">Não tem conta? <a href="?page=register">Cadastre-se</a></p>
+<script src="./assets/js/login.js"></script>

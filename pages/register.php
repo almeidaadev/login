@@ -78,5 +78,4 @@
         </button>
     </div>
 </form>
-
 <script src="./assets/js/register.js"></script>
